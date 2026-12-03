@@ -27,7 +27,7 @@ export default function Page() {
 <h2>5. Acceptable use</h2>
 <p>Do not cheat, modify, reverse engineer, decompile or tamper with the Game or its purchase verification; use bots or exploits; commit fraud (including chargeback abuse); or use the Game unlawfully. We may block access to purchase verification for fraudulent activity.</p>
 <h2>6. Progress on your device</h2>
-<p>Progress is stored on your device only. We cannot recover progress lost through uninstalling, device loss or data clearing.</p>
+<p>Progress is stored on your device with an anonymous cloud backup. We will try to restore a backup on request (with your Player ID) but cannot guarantee recovery of lost progress.</p>
 <h2>7. Disclaimer and limitation of liability</h2>
 <p>The Game is provided "as is" without warranties of any kind, to the extent permitted by law. To the maximum extent permitted by law, we are not liable for indirect, incidental or consequential damages, and our total liability is limited to the amount you paid us for the Game in the 12 months before the claim. Nothing excludes liability that cannot be excluded by law, including for death or personal injury caused by negligence or for fraud, or your statutory consumer rights.</p>
 <h2>8. Changes and termination</h2>

@@ -20,5 +20,5 @@ Key facts:
 - [Press kit](https://jellygates.wakeupmonster.com/press/): fact sheet, screenshots, brand colours, fonts
 - [Privacy Policy](https://jellygates.wakeupmonster.com/privacy/): data collected, ads, purchases, user rights
 - [Terms of Use](https://jellygates.wakeupmonster.com/terms/): licence, virtual items, purchases
-- [Delete your data](https://jellygates.wakeupmonster.com/delete-data/): how to delete local data and purchase-verification records
+- [Delete your data](https://jellygates.wakeupmonster.com/delete-data/): how to delete local data, the cloud backup and purchase records
 

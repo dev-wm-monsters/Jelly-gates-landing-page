@@ -25,7 +25,7 @@ const features: { t: string; d: string; tile: string; sym: string }[] = [
   { t: "Slide & match", d: "Drag jellies across the board and out through the gate with the same colour and symbol. Clear the board before the timer runs out; fewer moves earn more stars.", tile: "pink", sym: "heart" },
   { t: "Build your jelly town", d: "Stars turn into houses, a bakery and a glowing fountain. Spend them to build Jelly Town and unlock new zones such as Caramel Canyon.", tile: "sun", sym: "star" },
   { t: "Fresh every day", d: "Daily challenge boards, daily treats, a lucky spin wheel, events and move challenges give you a reason to come back.", tile: "violet", sym: "diamond" },
-  { t: "Play as a guest", d: "No login and no sign-up. Jump straight in; your progress stays on your device.", tile: "sky", sym: "circle" },
+  { t: "Play as a guest", d: "No login and no sign-up. Jump straight in; your progress is saved automatically.", tile: "sky", sym: "circle" },
   { t: "Boosters when you're stuck", d: "Freeze the timer or pop a jelly with boosters bought with coins or won from spins and rewards.", tile: "mint", sym: "plus" },
   { t: "Candy Glass look", d: "Glossy, glowing candy art with skins and trails that change how your jellies look, never how the puzzles play.", tile: "orange", sym: "hexagon" },
 ];
