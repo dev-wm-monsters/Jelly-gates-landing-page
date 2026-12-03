@@ -41,5 +41,5 @@ export const FAQ: { q: string; a: string }[] = [
   { q: "Does Jelly Gates show ads?", a: "Yes. The game shows rewarded and interstitial ads from Google AdMob. Rewarded ads are optional, and the Remove ads purchase removes interstitial ads." },
   { q: "What data does Jelly Gates collect?", a: "Game data stays on your device. Google AdMob collects advertising data to serve ads, Google Play or Apple handle payments, and our purchase check receives only a purchase token and product id. See the Privacy Policy for the full list." },
   { q: "Is Jelly Gates for children?", a: "Jelly Gates is not directed at children under 13." },
-  { q: "How do I delete my data?", a: "Uninstalling the game deletes everything stored on your device. To remove purchase-verification records from our server, email us as described on the Delete your data page." },
+  { q: "How do I delete my data?", a: "Uninstalling the game deletes everything stored on your device. To remove purchase records held by our purchase provider, email us as described on the Delete your data page." },
 ];

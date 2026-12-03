@@ -8,7 +8,7 @@ Key facts:
 - Genre: sliding-block puzzle (casual)
 - Platforms: Android, iOS (launching; store links on the home page when live)
 - Accounts: none (guest play)
-- Purchases: Google Play Billing / Apple StoreKit, verified by our Firebase Cloud Functions backend with a purchase token and product id only
+- Purchases: Google Play Billing / Apple StoreKit, validated by RevenueCat (purchase token, product id and an anonymous app user id; no personal details)
 
 ## Pages
 - [Home, features and FAQ](https://jellygates.wakeupmonster.com/): what the game is, screenshots, frequently asked questions
